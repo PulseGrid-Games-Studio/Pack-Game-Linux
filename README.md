@@ -9,8 +9,11 @@ Colección oficial de juegos indie desarrollados por **PulseGrid Games Studio** 
 
 | Juego |              Género |      Motor / Tecnología | Descripción |
 | :--- | :--- | :--- | :--- |
-| **Serpient PyWar** | Arcade / Acción | Python + Pygame | Clásico juego de serpientes con bots IA, sistema de monedas, skins personalizadas en PNG y soporte multi-idioma. |
-| **Snack Dash 3D**  | Comida / Simulación | HTML5 / 3D | Entrega 100 pedidos a lo largo de 5 temporadas desafiantes. |
+| Serpient PyWar | Arcade / Acción | Python + Pygame | Clásico juego de serpientes con bots IA, sistema de monedas, skins personalizadas en PNG y soporte multi-idioma. |
+| Snack Dash 3D | Comida / Simulación | HTML5 / 3D  | Entrega 100 pedidos a lo largo de 5 temporadas desafiantes. |
+
+| Space Platformer | Arcade / Plataformas| HTML5 / JS  | Salta, apunta con el mouse y derrota drones y jefes con banda sonora original. |
+
 
 ---
 
@@ -19,7 +22,8 @@ Colección oficial de juegos indie desarrollados por **PulseGrid Games Studio** 
 Compatible con **Linux Mint, Ubuntu, Debian, Zorin OS, Pop!_OS** y derivados.
 
 ### 🐍 Instalar Serpient PyWar
-Abre tu terminal y ejecuta:
+Abre tu terminal y ejecuta
+:
 ```bash
 wget -q --show-progress https://github.com/PulseGrid-Games-Studio/Pack-Game-Linux/releases/download/v1.0.0/serpient-pywar_1.0.0_all.deb && sudo apt install -y ./serpient-pywar_1.0.0_all.deb && rm -f serpient-pywar_1.0.0_all.deb
 ```
