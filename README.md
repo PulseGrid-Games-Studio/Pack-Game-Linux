@@ -29,7 +29,7 @@ wget -q --show-progress https://github.com/PulseGrid-Games-Studio/Pack-Game-Linu
 Abre tu terminal y ejecuta:
 ```bash
 wget -q --show-progress https://github.com/PulseGrid-Games-Studio/Pack-Game-Linux/releases/download/v1.0.0/snack-dash-3d_1.0.0_all.deb && sudo apt install -y ./snack-dash-3d_1.0.0_all.deb && rm -f snack-dash-3d_1.0.0_all.deb
-`
+```
 `### 🚀 Instalar Space Platformer
 Abre tu terminal y ejecuta:
 ```bash
