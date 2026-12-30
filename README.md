@@ -36,7 +36,7 @@ Abre tu terminal y ejecuta:
 wget -q --show-progress • https://github.com:
 /PulseGrid-Games-Studio/Pack-Game-Linux/releases/download/v1.0.0/space-platformer_1.0.0_all.deb
  && sudo apt install -y ./space-platformer_1.0.0_all.deb && rm -f space-platformer_1.0.0_all.deb
-`
+```
 
 *(Nota: Al terminar la instalación, ambos juegos aparecerán automáticamente en tu **Menú de Aplicaciones > Juegos** y el instalador temporal se borrará para ahorrar espacio).*
 
